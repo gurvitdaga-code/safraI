@@ -54,3 +54,4 @@ input[type=text],input[type=email],select,textarea{font:400 1rem Jakarta,sans-se
 @media(max-width:480px){.choice span{padding:8px 14px}.acts .btn{width:100%}.steps li{grid-template-columns:44px 1fr}.card{padding:22px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .dh{font-size:1.5rem;margin-top:14px}.gap{margin-top:36px}.steps.flush{margin-top:0}
+.wl{margin-top:26px;max-width:500px}.wl>label{display:block;font-weight:600;margin-bottom:6px}.wl div{display:flex;gap:10px}.wl input[type=email]{border-radius:99px;padding-left:20px;min-width:0}.wl .btn{flex:none}@media(max-width:480px){.wl div{flex-direction:column}}
