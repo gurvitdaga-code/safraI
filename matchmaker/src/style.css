@@ -1,5 +1,7 @@
-@font-face{font-family:Outfit;src:url(/fonts/outfit.woff2) format("woff2");font-weight:100 900;font-display:swap}
-@font-face{font-family:Jakarta;src:url(/fonts/jakarta.woff2) format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:Outfit;src:url(/fonts/outfit-ext.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+20B9}
+@font-face{font-family:Jakarta;src:url(/fonts/jakarta-ext.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+20B9}
+@font-face{font-family:Outfit;src:url(/fonts/outfit.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0-20B8}
+@font-face{font-family:Jakarta;src:url(/fonts/jakarta.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0-20B8}
 :root{--ink:#241628;--mute:#6b5e70;--line:#ebdfe7;--bg:#fdf8fb;--pink:#d91c6a;--violet:#713bdf;--lilac:#f3ecfb;--grad:linear-gradient(120deg,#d91c6a,#713bdf)}
 *{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 Jakarta,system-ui,sans-serif}
